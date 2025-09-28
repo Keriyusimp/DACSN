@@ -1,0 +1,182 @@
+/* Challenge Arena Styles */
+.challenge-section {
+  margin-bottom: 30px;
+}
+
+.challenge-section h2 {
+  color: #ffd700;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.challenge-modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.pvp-mode, .pve-mode {
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 15px;
+  padding: 25px;
+  border: 2px solid #ffd700;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+}
+
+.pvp-mode h3, .pve-mode h3 {
+  color: #ffd700;
+  margin-bottom: 20px;
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+/* PVP Buttons */
+.find-opponent-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.find-opponent-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+}
+
+.find-opponent-btn.searching {
+  background: linear-gradient(45deg, #4ecdc4, #44a08d);
+}
+
+.friend-challenge {
+  display: flex;
+  gap: 10px;
+}
+
+.friend-btn {
+  flex: 1;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #ffd700;
+  border-radius: 6px;
+  color: #ffd700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.friend-btn:hover {
+  background: rgba(255, 215, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+/* PVE Boss List */
+.boss-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.boss-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #4ecdc4;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.boss-card:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(5px);
+}
+
+.boss-card.locked {
+  opacity: 0.6;
+  border-left-color: #666;
+  cursor: not-allowed;
+}
+
+.boss-info {
+  flex: 1;
+}
+
+.boss-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: white;
+}
+
+.boss-level {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  color: #ccc;
+}
+
+.boss-status {
+  font-size: 0.8rem;
+  color: #ffd700;
+  margin-top: 5px;
+}
+
+.challenge-btn {
+  background: linear-gradient(45deg, #4ecdc4, #44a08d);
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.challenge-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 3px 10px rgba(78, 205, 196, 0.4);
+}
+
+.lock-icon {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+/* Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .challenge-modes {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .friend-challenge {
+    flex-direction: column;
+  }
+}

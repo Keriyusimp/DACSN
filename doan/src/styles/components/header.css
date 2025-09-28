@@ -1,0 +1,508 @@
+/* Header Container */
+.header {
+  background-color: var(--header-bg);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Logo Styles */
+.logo-link {
+  text-decoration: none;
+}
+
+.logo h1 {
+  color: var(--primary-color);
+  margin: 0;
+  font-size: 2rem;
+  white-space: nowrap;
+  transition: transform 0.3s ease;
+}
+
+.logo h1:hover {
+  transform: scale(1.05);
+}
+
+/* === NAVIGATION LINKS (Circle Animation) === */
+.main-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.nav-link {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  color: var(--text-color);
+  background-color: transparent;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  min-width: 120px;
+  text-align: center;
+}
+
+.nav-link .nav-text {
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s ease;
+}
+
+/* Circles animation */
+.nav-link .circle {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 25px;
+  width: 25px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  transition: 0.6s ease;
+  opacity: 0;
+}
+
+.nav-link .circle1 {
+  transform: translate(-3.3em, -4em);
+  background-color: #0c66ed;
+}
+
+.nav-link .circle2 {
+  transform: translate(-6em, 1.3em);
+  background-color: #ff6b6b;
+}
+
+.nav-link .circle3 {
+  transform: translate(-0.2em, 1.8em);
+  background-color: #4ecdc4;
+}
+
+.nav-link .circle4 {
+  transform: translate(3.5em, 1.4em);
+  background-color: #ffd93d;
+}
+
+.nav-link .circle5 {
+  transform: translate(3.5em, -3.8em);
+  background-color: #6c5ce7;
+}
+
+/* Hover Effects for Navigation */
+.nav-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link:hover .circle {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(4);
+  transition: 1.5s ease;
+}
+
+.nav-link:hover .nav-text {
+  color: white;
+  font-weight: 700;
+}
+
+.nav-link.active {
+  background-color: lab(22.05% -2.37 20.84 / 0.1);
+}
+
+.nav-link.active .nav-text {
+  color: white;
+  font-weight: 700;
+}
+/* === PROFILE LINK (Modern Button Animation) === */
+.profile-link.animated-button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 12px 24px;
+  border: 3px solid;
+  border-color: transparent;
+  font-size: 14px;
+  background-color: inherit;
+  border-radius: 100px;
+  font-weight: 600;
+  color: var(--primary-color);
+  box-shadow: 0 0 0 2px var(--primary-color);
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  text-decoration: none;
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.profile-link.animated-button svg {
+  position: absolute;
+  width: 20px;
+  fill: var(--primary-color);
+  z-index: 9;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.profile-link.animated-button .arr-1 {
+  right: 12px;
+}
+
+.profile-link.animated-button .arr-2 {
+  left: -25%;
+}
+
+.profile-link.animated-button .circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: var(--primary-color);
+  border-radius: 50%;
+  opacity: 0;
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.profile-link.animated-button .text {
+  position: relative;
+  z-index: 1;
+  transform: translateX(-10px);
+  transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.profile-link.animated-button:hover {
+  box-shadow: 0 0 0 10px transparent;
+  color: var(--header-bg);
+  border-radius: 8px;
+}
+
+.profile-link.animated-button:hover .arr-1 {
+  right: -25%;
+}
+
+.profile-link.animated-button:hover .arr-2 {
+  left: 12px;
+}
+
+.profile-link.animated-button:hover .text {
+  transform: translateX(10px);
+}
+
+.profile-link.animated-button:hover svg {
+  fill: var(--header-bg);
+}
+
+.profile-link.animated-button:active {
+  scale: 0.95;
+  box-shadow: 0 0 0 3px var(--primary-color);
+}
+
+.profile-link.animated-button:hover .circle {
+  width: 180px;
+  height: 180px;
+  opacity: 1;
+}
+
+/* === LOGOUT BUTTON (Comic Style) === */
+.comic-button.logout-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff5252;
+  border: 2px solid #000;
+  border-radius: 8px;
+  box-shadow: 4px 4px 0px #000;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.comic-button.logout-btn:hover {
+  background-color: #fff;
+  color: #ff5252;
+  border: 2px solid #ff5252;
+  box-shadow: 4px 4px 0px #ff5252;
+  transform: translateY(-2px);
+}
+
+.comic-button.logout-btn:active {
+  background-color: #fcf414;
+  box-shadow: none;
+  transform: translateY(4px);
+}
+
+/* === USER AREA & DROPDOWN === */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+/* Profile Dropdown */
+.profile-dropdown {
+  position: relative;
+}
+
+.profile-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  padding: 8px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.profile-trigger:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.user-avatar {
+  font-size: 1.5rem;
+}
+
+.welcome-text {
+  font-weight: 600;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+.dropdown-arrow {
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+.profile-trigger:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  padding: 12px;
+  min-width: 180px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  backdrop-filter: blur(20px);
+  animation: dropdownFade 0.3s ease;
+}
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Dropdown link styles từ file thứ 2 */
+.dropdown-link {
+  padding: 12px 16px;
+  text-decoration: none;
+  color: var(--text-color);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-align: left;
+  border: none;
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dropdown-link:hover {
+  background-color: rgba(245, 210, 13, 0.1);
+  transform: translateX(5px);
+}
+
+/* Dropdown logout button styles từ file thứ 2 */
+.dropdown-logout-btn {
+  padding: 12px 16px;
+  background: linear-gradient(135deg, #e6ed61, #d9f72f);
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.dropdown-logout-btn:hover {
+  background: linear-gradient(135deg, #ff5252, #e53935);
+  transform: translateX(5px);
+  color: white;
+}
+
+/* === RESPONSIVE DESIGN === */
+@media (max-width: 1024px) {
+  .main-nav {
+    gap: 10px;
+  }
+  
+  .nav-link {
+    padding: 10px 18px;
+    min-width: 100px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 10px 20px;
+  }
+  
+  .main-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .nav-link {
+    padding: 8px 12px;
+    min-width: auto;
+    font-size: 0.85rem;
+    flex: 1;
+    max-width: 120px;
+  }
+  
+  .welcome-text {
+    display: none;
+  }
+  
+  .header-actions {
+    order: 2;
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  .logo {
+    order: 1;
+  }
+  
+  .profile-link.animated-button {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+  
+  .comic-button.logout-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-nav {
+    gap: 5px;
+  }
+  
+  .nav-link {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+    min-width: 80px;
+  }
+  
+  .logo h1 {
+    font-size: 1.5rem;
+  }
+  
+  .dropdown-menu {
+    min-width: 160px;
+    right: -10px;
+  }
+}
+
+/* === THEME SPECIFIC ADJUSTMENTS === */
+.light-theme .nav-link {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.light-theme .nav-link:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme .profile-trigger {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.light-theme .profile-trigger:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.light-theme .comic-button.logout-btn {
+  border-color: #333;
+  box-shadow: 4px 4px 0px #333;
+}
+
+.light-theme .comic-button.logout-btn:hover {
+  border-color: #ff5252;
+  box-shadow: 4px 4px 0px #ff5252;
+}
+
+/* Đảm bảo các link dropdown trong menu sử dụng đúng class */
+.dropdown-menu a {
+  padding: 12px 16px;
+  text-decoration: none;
+  color: var(--text-color);
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-align: left;
+  border: none;
+  background: none;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dropdown-menu a:hover {
+  background-color: rgba(245, 210, 13, 0.1);
+  transform: translateX(5px);
+}
+
+

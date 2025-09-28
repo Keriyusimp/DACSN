@@ -1,0 +1,390 @@
+/* Base Styles */
+@import url('base/reset.css');
+@import url('base/variables.css');
+
+/* Component Styles */
+@import url('components/buttons.css');
+@import url('components/cards.css');
+@import url('components/header.css');
+@import url('components/navigation.css');
+@import url('components/footer.css');
+@import url('components/layout.css');
+
+/* Theme Styles */
+@import url('themes/themetoggle.css');
+
+/* Page Specific Styles */
+@import url('pages/ChallengePanel.css');
+@import url('pages/StudentDB.css');
+@import url('pages/TeacherDB.css');
+@import url('pages/AdminDB.css');
+@import url('pages/login.css');
+
+/* Áp dụng theme cho toàn bộ ứng dụng */
+body {
+  transition: all 0.5s ease;
+}
+
+/* Math Arena main container */
+.math-arena {
+  background: 
+    var(--primary-bg),
+    url('../assets/images/anime-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  min-height: 100vh;
+  color: var(--text-color);
+  transition: all 0.5s ease;
+  position: relative;
+}
+
+.arena-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Đảm bảo các component sử dụng CSS variables */
+.math-arena {
+  background: 
+    var(--primary-bg),
+    url('../assets/images/anime-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-blend-mode: overlay;
+  min-height: 100vh;
+  color: var(--text-color);
+  transition: all 0.5s ease;
+  position: relative;
+}
+
+/* Cập nhật Challenge Section để sử dụng CSS variables */
+.challenge-section {
+  background: var(--challenge-bg); 
+  border-radius: 20px; 
+  padding: 2rem;
+  border: 2px solid var(--challenge-border); 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3); 
+  max-width: 1000px;
+  margin: 0 auto; 
+  transition: all 0.5s ease;
+}
+
+.challenge-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: var(--challenge-text); 
+}
+
+/* Đảm bảo các component khác cũng sử dụng CSS variables */
+.stat-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  transition: all 0.5s ease;
+}
+
+.practice-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  transition: all 0.5s ease;
+}
+
+.pvp-mode, .pve-mode {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  transition: all 0.5s ease;
+}
+
+/* Header sử dụng theme */
+.header {
+  background-color: var(--header-bg);
+  border-bottom: 1px solid var(--border-color);
+  transition: all 0.5s ease;
+}
+
+/* Stars overlay effect */
+.stars-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 1;
+  transition: opacity 0.5s ease;
+}
+
+.stars-overlay::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  box-shadow: 
+    10px 10px 1px rgba(255, 255, 255, 0.8), 50px 70px 0.5px rgba(255, 255, 255, 0.9),
+    150px 20px 0.9px rgba(255, 255, 255, 0.7), 200px 100px 0.7px rgba(255, 255, 255, 0.8),
+    350px 50px 1px rgba(255, 255, 255, 0.6), 400px 150px 0.5px rgba(255, 255, 255, 0.9),
+    550px 70px 0.8px rgba(255, 255, 255, 0.75), 620px 200px 1.2px rgba(255, 255, 255, 0.85);
+  transform: scale(3);
+  opacity: 0.5;
+}
+
+/* Stars chỉ hiện trong dark theme */
+.dark-theme .stars-overlay {
+  opacity: 1;
+}
+
+.light-theme .stars-overlay {
+  opacity: 0;
+}
+
+/* Layout chính cho dashboard */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Điều chỉnh layout chỉ còn 2 cột */
+.dashboard-layout-simple {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 40px;
+  min-height: 70vh;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Đảm bảo các component chiếm đủ không gian */
+.left-column, .right-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.challenge-section, .practice-section {
+  flex: 1;
+}
+
+/* Challenge Modes */
+.challenge-modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.pvp-mode, .pve-mode {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+}
+
+/* Boss List */
+.boss-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.boss-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.boss-name {
+  font-weight: bold;
+}
+
+.boss-level {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.lock-icon {
+  font-size: 1.5rem;
+}
+
+/* Leaderboard */
+.leaderboard-tabs {
+  display: flex;
+  margin-bottom: 20px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.leaderboard-list {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leaderboard-item {
+  display: flex;
+  padding: 15px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.leaderboard-item:last-child {
+  border-bottom: none;
+}
+
+.leaderboard-item.current-user {
+  background: rgba(255, 215, 0, 0.2);
+}
+
+.player-rank {
+  width: 50px;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.player-name {
+  flex: 1;
+}
+
+.player-score {
+  font-weight: bold;
+}
+
+/* Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 404 Page */
+.not-found-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  background: var(--primary-bg);
+  color: var(--text-color);
+}
+
+.not-found-container h1 {
+  font-size: 10rem;
+  font-weight: bold;
+  text-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  margin: 0;
+}
+
+.not-found-container h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.not-found-container p {
+  max-width: 450px;
+  margin-bottom: 30px;
+  opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .dashboard-layout-simple {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .arena-main {
+    padding: 20px 15px;
+  }
+  
+  .header-content {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .user-section {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .challenge-modes {
+    grid-template-columns: 1fr;
+  }
+  
+  .practice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-links {
+    flex-wrap: wrap;
+  }
+  
+  .header-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .action-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .dashboard-layout-simple {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .practice-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

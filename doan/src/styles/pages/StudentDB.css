@@ -1,0 +1,351 @@
+/* Stats Grid Styles */
+.stats-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: var(--primary-color);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  color: var(--text-color);
+}
+
+/* Daily Goal Styles */
+.daily-goal {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  padding: 1.5rem;
+  border: 2px solid gold;
+  margin-top: 1rem;
+}
+
+.goal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.goal-header h3 {
+  color: var(--primary-color);
+  margin: 0;
+}
+
+.goal-reward {
+  background: gold;
+  color: black;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.goal-text {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.progress-bar {
+  height: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff8a00, #ff2070);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  text-align: right;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+/* Practice Grid Styles */
+.practice-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: var(--primary-color);
+}
+
+.practice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.practice-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1.5rem;
+  text-align: center;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.practice-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.topic-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.topic-icon {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.topic-energy {
+  font-size: 0.8rem;
+  color: #ffd700;
+  background: rgba(255, 215, 0, 0.2);
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+}
+
+.topic-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text-color);
+}
+
+.topic-difficulty {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
+
+.start-button {
+  background: linear-gradient(135deg, #00b09b, #96c93d);
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.start-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 176, 155, 0.4);
+}
+
+/* Challenge Section Styles */
+.challenge-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: var(--primary-color);
+}
+
+.challenge-modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.challenge-section {
+  background: linear-gradient(135deg, #8dafec, #0d3f95); 
+  border-radius: 20px; 
+  padding: 2rem;
+  border: 2px solid rgba(255, 255, 255, 0.2); 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3); 
+  max-width: 1000px;
+  margin: 0 auto; 
+}
+
+.challenge-section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  color: gold; 
+}
+
+
+.pvp-mode, .pve-mode {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 1.5rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.pvp-mode h3, .pve-mode h3 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+.friend-challenge {
+  display: flex;
+  gap: 1rem;
+}
+
+.friend-btn {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-color);
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.friend-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Boss List Styles */
+.boss-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.boss-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 1rem;
+  transition: background 0.3s ease;
+}
+
+.boss-card:hover:not(.locked) {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.boss-card.locked {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.boss-avatar {
+  font-size: 2rem;
+}
+
+.boss-info {
+  flex: 1;
+}
+
+.boss-name {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.boss-level {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.boss-status {
+  font-size: 0.8rem;
+  color: #ffd700;
+  margin-top: 0.3rem;
+}
+
+.challenge-btn {
+  background: linear-gradient(135deg, #ff8a00, #ff2070);
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.challenge-btn:hover {
+  transform: scale(1.05);
+}
+
+.lock-icon {
+  font-size: 1.5rem;
+  opacity: 0.5;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .challenge-modes {
+    grid-template-columns: 1fr;
+  }
+  
+  .practice-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .friend-challenge {
+    flex-direction: column;
+  }
+}
+.dashboard-layout {
+  display: flex;
+  flex-direction: column;   /* xếp theo cột */
+  justify-content: center;  /* căn giữa theo chiều dọc container */
+  align-items: center;      /* căn giữa theo chiều ngang */
+  gap: 2rem;                /* khoảng cách giữa các khối */
+  width: 100%;
+}
+.dashboard-section {
+  width: 80%;      /* cho to hơn */
+  max-width: 1000px;  /* giới hạn chiều rộng */
+}
